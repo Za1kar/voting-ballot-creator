@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voting Ballot Creator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <strong>Voting Ballot Creator</strong>
+    <nav><a href="/" aria-current="page">Vote</a><a href="/admin.html">Admin</a></nav>
+</header>
+<main>
+    <h1>Student ballots</h1>
+    <p>Choose one option per ballot. Results appear when voting closes.</p>
+    <label>Student ID
+        <input id="studentId" placeholder="e.g. S102" maxlength="20" autocomplete="off">
+    </label>
+    <section id="ballots"></section>
+</main>
+</body>
+</html>

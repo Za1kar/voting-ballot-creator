@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin | Voting Ballot Creator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+    <strong>Voting Ballot Creator</strong>
+    <nav><a href="/">Vote</a><a href="/admin.html" aria-current="page">Admin</a></nav>
+</header>
+<main>
+    <h1>Manage ballots</h1>
+    <p>Enter the admin PIN to create, close, reopen or delete a ballot.</p>
+    <label>Admin PIN
+        <input type="password" id="pin" placeholder="Enter PIN" autocomplete="off">
+    </label>
+    <form id="create">
+        <h2>New ballot</h2>
+        <label>Question
+            <input name="question" placeholder="Which activity should we organize?" maxlength="150" required>
+        </label>
+        <label>Choices (2 to 10, one per line)
+            <textarea name="options" rows="3" placeholder="Movie night&#10;Football match&#10;Quiz night" required></textarea>
+        </label>
+        <button>Create ballot</button>
+        <p role="status"></p>
+    </form>
+    <section id="ballots"></section>
+</main>
+</body>
+</html>
